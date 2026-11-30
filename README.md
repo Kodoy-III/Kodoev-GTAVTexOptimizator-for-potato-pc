@@ -12,7 +12,6 @@ It provides a small Win32 GUI and a command-line backend written in C++20. The p
 
 - Scans RPF archives, including nested archives.
 - Removes matching YTD resources whose names end in `+hi.ytd`, `+hidr.ytd`, or `+hifr.ytd`.
-- Keeps unrelated resources and model files such as `_hi.ydr`.
 - Supports preview/dry-run mode.
 - Supports folder scans and selecting individual RPF files.
 
@@ -80,20 +79,6 @@ Keep `GTA5Optimizer.exe` next to `GTA5OptimizerGUI.exe`; the GUI starts the back
 - Texture resizing can change visual quality. Review results in-game before replacing files in an active mod setup.
 - This is an experimental project; there is no guarantee of compatibility with every GTA V build or every mod archive.
 
-## Game files and privacy
-
-This repository contains source code only. It does **not** include GTA V game files, game archives, textures, executables, `magic.dat`, ragekit key files or other game-derived data.
-
-Use files from a copy of the game that you are legally entitled to access. Keep `magic.dat`, key material and personal game paths outside the repository. Do not commit game archives, generated output archives or private key files.
-
 ## Third-party dependency
 
 At configure time, CMake fetches [ragekit](https://github.com/RatPrez/ragekit) at the pinned tag `v0.3.1`. ragekit is a separate project and is distributed under the MIT License; see its upstream repository for its license text and notices. Its transitive components retain their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-## Project license
-
-No license has been selected for GTA5Optimizer yet. Until a license is added, the source is publicly viewable on GitHub, but other people do not automatically receive permission to reuse, modify or redistribute it. Choose and add a license before describing the project as open source.
-
-## Disclaimer
-
-GTA5Optimizer is an independent community project and is not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA V and RAGE are trademarks of their respective owners.
