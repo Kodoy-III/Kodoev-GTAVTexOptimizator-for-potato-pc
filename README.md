@@ -1,6 +1,6 @@
-# GTA5Optimizer
+# Kodoev-GTAVTexOptimizator
 
-**GTA5Optimizer** is an experimental native Windows utility for inspecting and processing Grand Theft Auto V RPF archives and YTD texture dictionaries.
+**GTAVTexOptimizator** is an experimental native Windows utility for inspecting and processing Grand Theft Auto V RPF archives and YTD texture dictionaries.
 
 It provides a small Win32 GUI and a command-line backend written in C++20. The project uses [ragekit](https://github.com/RatPrez/ragekit) for GTA V file-format support.
 
